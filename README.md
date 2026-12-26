@@ -1,10 +1,23 @@
 # Application Tracking System (ATS) — Multimodal Resume & JD Matcher
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Gemini](https://img.shields.io/badge/LLM-Google%20Gemini-4285F4?logo=google&logoColor=white)](https://ai.google.dev/)
+
+
 Streamlit web application (`app.py`) using **Google Gemini (`gemini-2.0-flash-lite`)** and **PDF-to-Image conversion (`pdf2image`)** to evaluate resumes visually and textually against target job descriptions.
 
 ## Key Features & What Makes It Different
 - **Multimodal Layout-Aware Resume Screening**: Unlike text-only PDF parsers that break on multi-column or graphic CVs, `app.py` converts PDF resumes into images via `pdf2image` and passes them directly to Gemini Vision alongside the job description.
 - **Dual Recruiter Modes**: Supports both **HR Resume Evaluation** (strengths/weaknesses against JD) and **Percentage Match + Missing Keywords** analysis.
+
+## System Pipeline
+```mermaid
+flowchart LR
+  A["Uploaded PDF Resume + Job Description"] --> B["PDF-to-Image Conversion"]
+  B --> C["Gemini Vision Multimodal Evaluation"]
+  C --> D["ATS Match Score & Missing Keywords"]
+```
 
 ## Project Structure
 ```

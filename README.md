@@ -1,87 +1,19 @@
-﻿<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Application%20Tracking%20System%20Using%20RAG&fontSize=32&fontColor=ffffff&animation=twinkling&fontAlignY=35"/>
-</div>
+# Application Tracking System (ATS) Using Multimodal AI
 
-# Application-Tracking-System-Using-RAG
+Automated resume screening and candidate-to-job-description matching application built with **Streamlit**, **Google Gemini**, and **pdf2image**.
 
-Intelligent resume screening and application tracking system using RAG (Retrieval-Augmented Generation) for smart candidate matching.
+## Key Functionalities
+- **Visual & Textual Resume Parsing**: Converts uploaded PDF resumes into high-resolution page images (`pdf2image` + `PIL`) so layout-heavy CVs are evaluated accurately alongside job descriptions.
+- **ATS Match Scoring & Gap Analysis**: Generates percentage match scores, missing skill keywords, and tailored recruiter feedback via `app.py`.
 
----
-
-## Project Status: âœ… COMPLETE & READY FOR DEPLOYMENT
-
-![GitHub stars](https://img.shields.io/github/stars/Abdul-Insighht/=social)
-![GitHub forks](https://img.shields.io/github/forks/Abdul-Insighht/=social)
-
----
-
-## ðŸ› ï¸ Tech Stack
-
-```
-Python, LangChain, RAG, FAISS, Streamlit
-```
-
----
-
-## ðŸš€ Getting Started
-
-1. **Clone the repository**
+## Quick Start
 ```bash
 git clone https://github.com/Abdul-Insighht/Application-Tracking-System-Using-RAG.git
 cd Application-Tracking-System-Using-RAG
-```
-
-2. **Install dependencies**
-```bash
 pip install -r requirements.txt
+# Add GOOGLE_API_KEY in .env
+streamlit run app.py
 ```
 
-3. **Run the project**
-```bash
-python main.py
-```
-
----
-
-## â­ Quick Links
-
-â­ [Star this repo](https://github.com/Abdul-Insighht/Application-Tracking-System-Using-RAG) â€¢ ðŸ› [Report Bug](https://github.com/Abdul-Insighht/Application-Tracking-System-Using-RAG/issues) â€¢ ðŸ’¡ [Request Feature](https://github.com/Abdul-Insighht/Application-Tracking-System-Using-RAG/issues)
-
----
-
-Made with â¤ï¸ using Python & AI Technologies â€” Demonstration by **Abdul-Insighht** - Data Science Specialist | AI Agent & Agentic AI Developer
-
----
-
-## ðŸ‘¤ Author
-
-<table>
-<tr>
-<td>
-
-**Hafiz Abdul Rehman**  
-[Abdul-Insighht](https://github.com/Abdul-Insighht) Â· he/him  
-**Data Science Specialist | AI Agent & Agentic AI Developer**
-
-[![GitHub](https://img.shields.io/badge/GitHub-Abdul--Insighht-181717?style=flat-square&logo=github)](https://github.com/Abdul-Insighht)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
-
-</td>
-</tr>
-</table>
-
----
-
-## ðŸ“„ License
-
-This project is licensed under the **MIT License**.
-
----
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
-</div>
-
-<div align="center">
-  <sub>â­ï¸ From <a href="https://github.com/Abdul-Insighht">Abdul-Insighht</a> â€” Passionate about AI, ML, and solving real-world problems</sub>
-</div>
+## Author
+**Hafiz Abdul Rehman** — [GitHub](https://github.com/Abdul-Insighht) · [LinkedIn](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
